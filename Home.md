@@ -1,1 +1,1 @@
-This program is CPU speed dependent.
+Both examples are CPU speed dependent.
