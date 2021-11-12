@@ -1,1 +1,1 @@
-All examples except PlayWav2.bas are CPU speed dependent.
+All examples except PlayWav2.bas (which uses DMA) are CPU speed dependent.
